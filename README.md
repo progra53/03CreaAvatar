@@ -21,7 +21,7 @@ Texto legal completo: https://creativecommons.org
 ## Qué hace exactamente dentro del flujo de trabajo:
 - **Genera expresiones faciales desde cero:** Los personajes descargados de Mixamo tienen esqueleto corporal, pero tienen el rostro completamente rígido. qtmesh facerig detecta la geometría de la cara (ojos, cejas, boca, mejillas) mediante modelos de aprendizaje automático (ONNX) y crea las deformaciones necesarias para parpadear, sonreír y hablar.
 - **Convierte de FBX a GLB:** Transforma el archivo .fbx original de Mixamo en un archivo .glb estándar con todos esos morph targets incrustados, dejándolo listo para que pygltflib le agregue las etiquetas de VRM 1.0.
-- **Ahorra horas de modelado manual:** Reemplaza el trabajo de esculpir una por una las 52 expresiones faciales en Blender antes de exportar tu avatar para XR Animator.
+- **Ahorra horas de modelado manual:** Reemplaza el trabajo de esculpir una por una las 52 expresiones faciales en Blender antes de exportar el avatar para ser usado por XR Animator.
 
 ## Etapas
 - Módulos nativos de Python (ya vienen incluidos)
