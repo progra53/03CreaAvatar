@@ -1,3 +1,5 @@
+## $\color{#0969DA}{\textsf{\textbf{Audiencia: Instructor Programador}}}$
+
 ## Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)
 Copyright (c) 2026 CreaAvatar
 
