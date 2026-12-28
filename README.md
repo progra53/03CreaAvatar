@@ -1,4 +1,4 @@
-## $\color{#0969DA}{\textsf{\textbf{Audiencia: Todo público (seguidores del canal y autodidactas)}}}$ $\color{#0969DA}{\textsf{\textbf{ e instructores programadores que busquen material didáctico de apoyo.}}}$
+## $\color{#0969DA}{\textsf{\textbf{Audiencia: Todo público (autodidactas)}}}$ $\color{#0969DA}{\textsf{\textbf{ e instructores programadores que busquen material didáctico de apoyo.}}}$
 
 ## Licencia Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)
 Copyright (c) 2026 CreaAvatar
