@@ -14,13 +14,15 @@ flowchart TD
         E -- Sí --> G["Definir ruta_glb_temp e iniciar try"]
 
         subgraph STEP1 ["Paso 1: Rigging Facial Externo"]
-            G --> H["generar_glb_con_facerig()<br/>(subprocess: qtmesh facerig)"]
+            H["generar_glb_con_facerig()<br/>(subprocess: qtmesh facerig)"]
             H --> I{"¿Comando exitoso?"}
             I -- No --> J["Capturar error y sys.exit(1)"]
         end
 
+        G --> H
+
         subgraph STEP2 ["Paso 2: Mapeo y Estructura VRM 1.0 (pygltflib)"]
-            I -- Sí --> K["Cargar _temp.glb con<br/>pygltflib.GLTF2().load()"]
+            K["Cargar _temp.glb con<br/>pygltflib.GLTF2().load()"]
             K --> L["mapear_huesos_vrm()<br/>→ usa normalizar_nombre_hueso_mixamo()"]
             L --> M{"¿Faltan huesos en<br/>HUESOS_OBLIGATORIOS_VRM1?"}
             M -- Sí --> N["Imprimir advertencia en consola"]
@@ -30,12 +32,18 @@ flowchart TD
             P --> Q["Inyectar extensión VRMC_vrm 1.0<br/>(meta, humanoid, expressions, lookAt)"]
         end
 
+        I -- Sí --> K
+
         subgraph STEP3 ["Paso 3: Exportación y Limpieza"]
-            Q --> R["Exportar binario final:<br/>gltf.save_binary(ruta_vrm_salida)"]
-            J --> S["finally: eliminar _temp.glb si existe"]
+            R["Exportar binario final:<br/>gltf.save_binary(ruta_vrm_salida)"]
+            S["finally: eliminar _temp.glb si existe"]
             R --> S
         end
+
+        Q --> R
+        J -- "Excepción" --> S
     end
 
     S --> T(["Fin"])
 ```
+
